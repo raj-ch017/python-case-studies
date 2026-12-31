@@ -1,0 +1,21 @@
+version: 1
+project:
+  title: Python Case Studies
+  authors:
+    - name: Rajdeep Chakraborty
+  github: https://github.com/raj-ch017/python-case-studies
+  toc:
+    - file: intro.md
+    - file: case_study1.ipynb
+    - file: case_study2.ipynb
+    - file: case_study3.ipynb
+    - file: case_study4.ipynb
+    - file: case_study5.ipynb
+    - file: case_study6.ipynb
+    - file: bibliography.md
+site:
+  template: book-theme
+  options:
+    logo: python_image.jpg
+    logo_text: Python Case Studies
+    favicon: python_image.jpg

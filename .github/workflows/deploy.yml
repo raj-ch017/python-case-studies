@@ -1,0 +1,55 @@
+# builds the book and puts it online after every push to main
+# https://raj-ch017.github.io/python-case-studies/
+
+name: Publish the book
+
+on:
+  push:
+    branches: [main]
+  # adds a button on GitHub to start it by hand
+  workflow_dispatch:
+
+env:
+  # the folder of the book on raj-ch017.github.io
+  BASE_URL: /${{ github.event.repository.name }}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Pages
+        uses: actions/configure-pages@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+
+      - name: Install Jupyter Book
+        run: npm install -g jupyter-book@2
+
+      - name: Build the book
+        working-directory: book
+        run: jupyter-book build --html
+
+      - name: Upload the book
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: book/_build/html
+
+      - name: Put the book online
+        id: deployment
+        uses: actions/deploy-pages@v5
