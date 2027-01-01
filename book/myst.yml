@@ -19,3 +19,4 @@ site:
     logo: python_image.jpg
     logo_text: Python Case Studies
     favicon: python_image.jpg
+    style: book_style.css

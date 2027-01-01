@@ -1,3 +1,14 @@
-jupyter-book
-matplotlib
+# to build the book
+jupyter-book>=2
+
+# to run the notebooks
+notebook
 numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+networkx
+bokeh
+cartopy
+folium

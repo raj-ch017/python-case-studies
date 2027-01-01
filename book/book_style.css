@@ -1,0 +1,4 @@
+/* less space between the author's name and the line at the top of each chapter */
+.myst-jp-nb-block > hr:first-of-type {
+  margin-top: -1.5rem;
+}

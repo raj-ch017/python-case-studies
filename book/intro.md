@@ -1,8 +1,10 @@
 # Python Case Studies
 
-In 2023, I worked on six case studies to practice Python for data analysis. They cover very different topics, from DNA and whisky to migrating birds and village networks. Most of them stopped once the code worked and the plot was drawn.
+So far in my Python learning journey, I have taken courses and gone through books to build a solid understanding of the foundations. I have solved many problems and written code to work with, analyze, and plot different types of data. But what I felt was missing was a direct application of Python in a research setting. Using different data, how can Python help in analyzing and answering questions, and how can that be used to come up with new questions?
 
-In 2026, I came back to them. Every chapter now has two parts: the original case study, and a section called **2026 Additions** with new questions, new plots and, for some chapters, new data.
+This was one of the goals of the course I had enrolled in, [Using Python for Research](https://www.edx.org/learn/python/harvard-university-using-python-for-research) by HarvardX on edX. The case studies in this book were initially based on that course. Having gone through that code, I then wanted to implement my own ideas, and all of it has come together in this book.
+
+Every chapter has two parts: the original case study from 2023, and a section called **2026 Additions** with my own questions, new plots and, for some chapters, new data.
 
 ## The Chapters
 
@@ -25,5 +27,7 @@ The chapters do not depend on each other, so you can start with any of them.
 ## How to Read This Book
 
 You do not have to know Python to follow the text and the plots. The code is shown next to the results, so you can also see how each plot was made. Every 2026 section ends with a short summary and the sources of its data.
+
+The hand-drawn look of the plots is inspired by [xkcd](https://xkcd.com), the webcomic by Randall Munroe, and their font is [Comic Neue](https://github.com/crozynski/comicneue).
 
 The notebooks and the data are in the [GitHub repository](https://github.com/raj-ch017/python-case-studies). If you find a mistake, please [open an issue](https://github.com/raj-ch017/python-case-studies/issues).

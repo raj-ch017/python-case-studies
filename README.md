@@ -10,7 +10,7 @@ Six case studies that use Python to explore data, from DNA and whisky to migrati
 
 <h2 align="center">The Chapters</h2>
 
-I wrote the case studies in 2023. In 2026, each of them got a new section with more questions and plots.
+The original case studies are from 2023 and are based on the course [Using Python for Research](https://www.edx.org/learn/python/harvard-university-using-python-for-research) by HarvardX on edX. In 2026, I added a new section to each of them, with my own questions and plots.
 
 | Chapter | Original case study | 2026 additions |
 |:--|:--|:--|
@@ -31,16 +31,16 @@ jupyter-book start
 
 <h2 align="center">Folders</h2>
 
-- `book/`: the notebooks, with one for each chapter, and the images and settings of the book
+- `book/`: the notebooks, with one for each chapter, and the images, settings, plot style and fonts of the book
 - `datasets/`: the data, with one folder for each case study
 - `images/`: the picture on this page
 
 <h2 align="center">How to run it</h2>
 
-Install the packages, then open a notebook from the `book` folder:
+Install the packages from the main folder, then open a notebook from the `book` folder:
 
 ```
-pip install notebook numpy pandas matplotlib scipy scikit-learn networkx bokeh cartopy folium
+pip install -r requirements.txt
 ```
 
 Two data files of the original case studies are not in this repository: the 102 books of chapter 2 and the bird data of chapter 5. The results are saved in the notebooks, but those cells cannot be run again. The 2026 sections include all their data.
@@ -55,3 +55,9 @@ Two data files of the original case studies are not in this repository: the 102 
 - **Networks:** [The Diffusion of Microfinance](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/U3BIHX), Harvard Dataverse
 
 The sources of the 2026 sections are listed at the end of each chapter.
+
+<h2 align="center">Credits</h2>
+
+- **Course:** [Using Python for Research](https://www.edx.org/learn/python/harvard-university-using-python-for-research), by Jukka-Pekka Onnela, HarvardX on edX
+- **Style of the plots:** inspired by [xkcd](https://xkcd.com), the webcomic by Randall Munroe, and based on the [xkcd style of Matplotlib](https://matplotlib.org/stable/gallery/showcase/xkcd.html)
+- **Font of the plots:** [Comic Neue](https://github.com/crozynski/comicneue), by The Comic Neue Project Authors, under the SIL Open Font License
