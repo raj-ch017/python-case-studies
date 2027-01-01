@@ -4,3 +4,6 @@ _build/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+# full bird tracking files, too large for GitHub
+datasets/case study 5/raw/

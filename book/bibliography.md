@@ -12,6 +12,7 @@ Here is a comprehensive list of resources:
 * [scikit-learn](https://scikit-learn.org/stable/)
 * [Kaggle](https://www.kaggle.com/datasets/koki25ando/scotch-whisky-dataset)
 * [Lifewatch INBO](https://pureportal.inbo.be/en/datasets/)
+* Stienen, E. W. M., Müller, W., Lens, L., Govaert, S., Milotic, T. and Desmet, P. (2026), [LBBG_ADULT - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Belgium](https://zenodo.org/records/22083084), Research Institute for Nature and Forest (INBO)
 * [Cartopy](https://scitools.org.uk/cartopy/docs/latest/)
 * [Folium](https://python-visualization.github.io/folium/)
 
